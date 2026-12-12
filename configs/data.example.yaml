@@ -1,0 +1,15 @@
+# Example Ultralytics data.yaml for object detection.
+# Notebook 02 writes this file for you; this copy shows the format.
+
+path: /content/datasets/my-dataset   # dataset root (absolute path)
+train: images/train                  # relative to path
+val: images/val
+test: images/test                    # optional
+
+# class id → name (ids must start at 0 and match the first number in each label line)
+names:
+  0: car
+  1: truck
+  2: bus
+  3: pedestrian
+  4: cyclist

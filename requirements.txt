@@ -1,0 +1,13 @@
+# Colab already has PyTorch, OpenCV, pandas and matplotlib. The notebooks install ultralytics themselves.
+# This file is for running the notebooks or tests on your own machine.
+ultralytics>=8.4
+onnx
+onnxruntime
+pandas
+matplotlib
+pillow
+pyyaml
+jupyterlab
+
+# tests
+pytest

@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+
+# Created when running the notebooks locally
+yolo-colab/
+datasets/
+runs/
+samples/
+*.pt
+*.onnx
+*.engine
+*.mp4
+*.mov
+*.zip
+*.cache
