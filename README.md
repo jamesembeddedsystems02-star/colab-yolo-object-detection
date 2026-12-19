@@ -1,4 +1,4 @@
-# YOLO26 Object Detection on Google Colab
+# YOLO26 Object Detection Course on Google Colab
 
 **A hands-on course, from first detection to a deployable model.** Five Colab notebooks take you through the full computer-vision workflow with [Ultralytics YOLO26](https://docs.ultralytics.com/models/yolo26/): run a pretrained detector, build a clean dataset, train on your own classes, find where the model fails, and export it to ONNX / TensorRT for edge devices like NVIDIA Jetson.
 
@@ -104,3 +104,7 @@ The notebooks detect when they're running outside Colab and skip the Drive and u
 ---
 
 Created by **James Garapati**. If this course helped you, star the repo and share it with someone learning computer vision.
+
+## Related projects
+
+- [Jetson Nano Simulator Online: JetSim](https://github.com/jamesembeddedsystems02-star/jetson-nano-virtual-Simulator-)
